@@ -9,6 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AutoCare</title>
     <link rel="stylesheet" href="<?= $link->asset('css/autocare.css') ?>">
+    <script defer src="<?= $link->asset('js/servis.js') ?>"></script>
 </head>
 <body>
 <div class="page">
