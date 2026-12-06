@@ -150,3 +150,11 @@ Stránka pre administrátora na správu typov servisných úkonov a používate�
 - výpočet priemerných nákladov na kilometer
 - možnosť pridať fotografiu vozidla
 - tmavý režim aplikácie
+
+## Testovacie účty
+
+- Používateľské meno: test
+- Heslo: test123
+
+- Používateľské meno: autocare
+- Heslo: autocare

@@ -15,7 +15,12 @@
 <div class="page">
     <header class="header">
         <h1>AutoCare</h1>
-        <div class="account"><span>Môj profil</span><span>Odhlásiť sa</span></div>
+        <div class="account">
+            <?php if ($user->isLoggedIn()): ?>
+                <span><?= e($user->getName()) ?></span>
+                <form method="post" action="?c=Auth&amp;a=logout"><button type="submit">Odhlásiť sa</button></form>
+            <?php endif; ?>
+        </div>
     </header>
     <nav class="navigation" aria-label="Hlavná navigácia">
         <a href="/?c=Home&a=index">Dashboard</a>

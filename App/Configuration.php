@@ -2,7 +2,7 @@
 
 namespace App;
 
-use Framework\Auth\DummyAuthenticator;
+use App\Auth\DatabazovyAuthenticator;
 use Framework\Core\ErrorHandler;
 use Framework\DB\DefaultConventions;
 
@@ -66,7 +66,7 @@ class Configuration
      * Class name for the authenticator. This class must implement the IAuthenticator interface. Comment out this line
      * if authentication is not required in the application.
      */
-    public const AUTH_CLASS = DummyAuthenticator::class;
+    public const AUTH_CLASS = DatabazovyAuthenticator::class;
 
     /**
      * Class name for the error handler. This class must implement the IHandleError interface.
@@ -110,5 +110,5 @@ class Configuration
     public const CONTENT_SECURITY_POLICY_REPORT_ONLY = true;
 
     // Session key for storing the user identity
-    public const IDENTITY_SESSION_KEY = 'fw.session.user.identity';
+    public const IDENTITY_SESSION_KEY = 'autocare.user.identity';
 }
